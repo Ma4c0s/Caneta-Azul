@@ -1,0 +1,55 @@
+#div2 {
+border-color: lightgrey;
+border-style: dotted;
+width: 50%;
+margin-top: auto;
+display: block;
+height: 100%;
+padding-bottom: 0%;
+background-color: rgba(105, 105, 105, 0.507);
+
+}
+
+#div1 {
+width: 50%;
+display: block;
+border-color: lightgrey;
+border-style: dotted;
+margin-top: 20px;
+margin-top: auto;
+padding-bottom: 0%;
+height: 400px;
+background-color: rgba(105, 105, 105, 0.507);
+}
+
+#div5000 {
+width: 100%;
+padding: 0px;
+display: inline-flex;
+height: 400px;
+padding-bottom: 0%;
+}
+
+body {
+background-image: url(Deus.png);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+p {
+font-weight: bold;
+font-size: large;
+text-align: justify;
+margin: 20px;
+}
+
+img {
+height: 100%;
+}
+
+#titulo {
+text-align: center;
+font-style: italic;
+font-size: larger;
+}
